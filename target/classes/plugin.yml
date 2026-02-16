@@ -1,0 +1,14 @@
+name: DamagedChunk
+version: 1.0.0-SNAPSHOT
+main: me.yamikingg.damagedchunk.Damagedchunk
+api-version: '1.21'
+authors: [Yamikingg]
+description: Deletes chunks where players take damage after 5 seconds.
+commands:
+  damagedchunk:
+    description: Reloads the plugin configuration.
+    permission: damagedchunk.admin
+permissions:
+  damagedchunk.admin:
+    description: Allows reloading the plugin.
+    default: op
